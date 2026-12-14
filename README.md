@@ -1,1 +1,1 @@
-# colposcopy-domain-generalization
+# colposcopy-failure-analysis
